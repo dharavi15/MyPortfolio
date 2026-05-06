@@ -3,11 +3,14 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Jinni Girhotra | Business Analyst</title>
+<title>Shweta Sharma| Fullstack Developer</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <script>emailjs.init("18ffNnazJGDtf4sP6eRfj");</script>
 <style>
+  html {
+  font-size: 105%;
+}
   :root {
     --bg:       #f0ede8;
     --bg2:      #e8e4de;
@@ -70,6 +73,10 @@
     transition: color 0.2s;
   }
   .nav-links a:hover { color: var(--text); }
+  .nav-links a {
+  font-size: 0.72rem;
+}
+
   .nav-badge {
     font-family: var(--mono); font-size: 0.62rem;
     letter-spacing: 0.1em; text-transform: uppercase;
@@ -140,8 +147,8 @@
   }
   .hero-photo {
     width: 100%; height: 100%;
-    object-fit: cover; object-position: center 40%;
-    transform: scale(1); transform-origin: center 25%;
+    object-fit: cover; object-position: center 55%;
+    transform: scale(1); transform-origin: center 15%;
     display: block;
   }
 
@@ -171,25 +178,25 @@
 
   .hero-text-col { padding-top: 8px; }
   .hero-greeting {
-    font-family: var(--mono); font-size: 0.65rem;
+    font-family: var(--mono); font-size: 0.72rem;
     letter-spacing: 0.22em; color: var(--muted);
     text-transform: uppercase; margin-bottom: 6px;
   }
   h1.hero-name {
     font-family: var(--serif);
-    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+    font-size: clamp(2rem, 3.5vw, 3rem);
     font-weight: 700; line-height: 1.1;
     margin-bottom: 18px; color: var(--text);
     letter-spacing: -0.02em;
   }
   .hero-role-line {
-    font-family: var(--mono); font-size: 0.72rem;
+    font-family: var(--mono); font-size: 0.78rem;
     color: var(--muted); letter-spacing: 0.1em;
     margin-bottom: 22px;
   }
   .typed-text { color: var(--accent); font-weight: 500; }
   .hero-desc {
-    font-size: 0.93rem; line-height: 1.85;
+    font-size: 1rem; line-height: 1.9;
     color: var(--muted); max-width: 520px;
     margin-bottom: 34px; font-weight: 300;
   }
@@ -198,7 +205,7 @@
     display: flex; gap: 32px; align-items: center;
   }
   .hero-link {
-    font-family: var(--mono); font-size: 0.68rem;
+    font-family: var(--mono); font-size: 0.75rem;
     letter-spacing: 0.14em; text-transform: uppercase;
     color: var(--text); text-decoration: none;
     display: flex; align-items: center; gap: 6px;
@@ -213,7 +220,7 @@
     margin-bottom: 28px;
   }
   .btn {
-    font-family: var(--mono); font-size: 0.68rem;
+    font-family: var(--mono); font-size: 0.75rem;
     letter-spacing: 0.1em; text-transform: uppercase;
     padding: 12px 28px; cursor: pointer;
     text-decoration: none; transition: all 0.25s;
@@ -265,7 +272,7 @@
     display: grid; grid-template-columns: 1fr 1fr;
     gap: 64px; align-items: start;
   }
-  .about-left p { color: var(--muted); line-height: 1.9; margin-bottom: 14px; font-size: 0.94rem; font-weight: 300; }
+  .about-left p { color: var(--muted); line-height: 1.9; margin-bottom: 14px; font-size: 1rem; font-weight: 300; }
   .about-left p strong { color: var(--text); font-weight: 500; }
 
   .expertise-label {
@@ -275,12 +282,16 @@
   }
   .expertise-tags { display: flex; flex-wrap: wrap; gap: 8px; }
   .expertise-tag {
-    font-family: var(--mono); font-size: 0.68rem;
-    padding: 5px 13px;
+    font-family: var(--mono); font-size: 0.72rem;
+    padding: 5px 12px;
     border: 1px solid var(--border);
-    color: var(--muted); border-radius: 2px;
+    color: var(--muted); border-radius: 3px;
     background: var(--card);
     transition: all 0.2s; cursor: default;
+    letter-spacing: 0.04em;
+    transition: all 0.2s;
+    gap: 8px; 
+
   }
   .expertise-tag:hover { border-color: var(--accent); color: var(--text); }
 
@@ -390,7 +401,7 @@
   /* EXPERIENCE / TIMELINE */
   .timeline { position: relative; }
   .timeline-item {
-    display: grid; grid-template-columns: 160px 1fr;
+    display: grid; grid-template-columns: 220px 1fr;
     gap: 40px; padding-bottom: 52px; position: relative;
     opacity: 0; transform: translateY(16px);
     transition: opacity 0.5s, transform 0.5s;
@@ -398,24 +409,24 @@
   .timeline-item.visible { opacity: 1; transform: translateY(0); }
   .timeline-item::after {
     content: ''; position: absolute;
-    left: 159px; top: 12px; bottom: 0;
+    left: 220px; top: 12px; bottom: 0;
     width: 1px; background: var(--border);
   }
   .timeline-item:last-child::after { display: none; }
   .timeline-dot {
-    position: absolute; left: 153px; top: 8px;
+    position: absolute; left: 214px; top: 8px;
     width: 13px; height: 13px; border-radius: 50%;
     background: var(--bg); border: 2px solid var(--accent);
     z-index: 1;
   }
-  .timeline-left { text-align: right; padding-top: 4px; }
-  .timeline-period { font-family: var(--mono); font-size: 0.6rem; color: var(--accent); letter-spacing: 0.15em; margin-bottom: 4px; }
-  .timeline-company { font-family: var(--mono); font-size: 0.65rem; color: var(--muted); }
+  .timeline-left { text-align: right; padding-top: 4px;padding-right: 20px; }
+  .timeline-period { font-family: var(--mono); font-size: 0.72rem; color: var(--accent); letter-spacing: 0.15em; margin-bottom: 6px; }
+  .timeline-company { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); }
   .timeline-right {}
   .timeline-title { font-size: 1rem; font-weight: 600; color: var(--text); margin-bottom: 12px; }
   .timeline-bullets { list-style: none; }
   .timeline-bullets li {
-    font-size: 0.875rem; color: var(--muted); line-height: 1.8;
+    font-size: 0.95rem; color: var(--muted); line-height: 1.8;
     padding-left: 16px; position: relative; margin-bottom: 5px; font-weight: 300;
   }
   .timeline-bullets li::before { content: '—'; position: absolute; left: 0; color: var(--accent); font-size: 0.7rem; top: 3px; }
@@ -424,21 +435,21 @@
   .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
   .skill-category {
     background: var(--card); border: 1px solid var(--border);
-    padding: 24px; border-radius: 4px; transition: all 0.25s;
+    padding: 26px; border-radius: 4px; transition: all 0.25s;
   }
   .skill-category:hover { border-color: var(--accent); transform: translateY(-3px); box-shadow: 0 8px 28px rgba(0,0,0,0.07); }
   .skill-cat-title {
-    font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.2em;
+    font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.2em;
     color: var(--text); text-transform: uppercase; margin-bottom: 16px;
     display: flex; align-items: center; gap: 8px;
   }
   .skill-cat-title::before { content: '◆'; color: var(--accent); font-size: 0.5rem; }
   .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .tag {
-    font-family: var(--mono); font-size: 0.65rem; padding: 4px 10px;
+    font-family: var(--mono); font-size: 0.72rem; padding: 5px 12px;
     border: 1px solid var(--border); color: var(--muted);
     letter-spacing: 0.04em; transition: all 0.2s; cursor: default;
-    border-radius: 2px; background: var(--bg);
+    border-radius: 3px; background: var(--bg);
   }
   .tag:hover { background: rgba(200,168,75,0.1); color: var(--text); border-color: var(--accent); }
 
@@ -461,66 +472,166 @@
     transition: color 0.25s;
   }
   .project-card:hover .project-num { color: rgba(200,168,75,0.2); }
-  .project-name { font-size: 0.97rem; font-weight: 600; margin-bottom: 10px; color: var(--text); }
-  .project-desc { font-size: 0.83rem; color: var(--muted); line-height: 1.75; margin-bottom: 16px; font-weight: 300; }
+  .project-name { font-size: 1.1rem; font-weight: 600; margin-bottom: 12px; color: var(--text); }
+  .project-desc { font-size: 0.95rem; color: var(--muted); line-height: 1.8; margin-bottom: 18px; font-weight: 300; }
   .project-tech { display: flex; flex-wrap: wrap; gap: 6px; }
   .tech-badge {
-    font-family: var(--mono); font-size: 0.6rem; padding: 3px 9px;
+    font-family: var(--mono); font-size: 0.72rem; padding: 5px 12px;
     background: rgba(200,168,75,0.08); color: #967e35;
     border: 1px solid rgba(200,168,75,0.25); border-radius: 2px;
   }
 
-  /* SERVICES */
-  .services-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
-  .service-card {
-    padding: 28px 24px; border: 1px solid var(--border);
-    background: var(--card); transition: all 0.25s; cursor: default;
-    border-radius: 4px;
-  }
-  .service-card:hover { border-color: var(--accent); transform: translateY(-4px); box-shadow: 0 10px 32px rgba(0,0,0,0.07); }
-  .service-icon { font-size: 1.6rem; margin-bottom: 16px; }
-  .service-name { font-size: 0.95rem; font-weight: 600; margin-bottom: 10px; color: var(--text); }
-  .service-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.75; font-weight: 300; }
+  .project-links {
+  margin-top: 20px;
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
 
-  /* CONTACT */
-  .contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
-  .contact-tagline {
-    font-family: var(--serif); font-size: 1.5rem; font-style: italic;
-    color: var(--text); line-height: 1.4; margin-bottom: 28px;
-  }
-  .contact-info p { color: var(--muted); font-size: 0.92rem; line-height: 1.85; margin-bottom: 32px; font-weight: 300; }
-  .contact-item {
-    display: flex; align-items: center; gap: 14px;
-    margin-bottom: 16px; font-family: var(--mono); font-size: 0.72rem; color: var(--muted);
-    text-decoration: none; transition: color 0.2s;
-  }
-  .contact-item:hover { color: var(--text); }
-  .contact-item-icon {
-    width: 36px; height: 36px; border: 1px solid var(--border);
-    border-radius: 50%; display: flex; align-items: center;
-    justify-content: center; font-size: 0.9rem;
-    background: var(--card); color: var(--accent);
-    transition: all 0.2s; flex-shrink: 0;
-  }
-  .contact-item:hover .contact-item-icon { border-color: var(--accent); background: rgba(200,168,75,0.08); }
-  .contact-form { display: flex; flex-direction: column; gap: 14px; }
-  .form-group { display: flex; flex-direction: column; gap: 6px; }
-  .form-group label { font-family: var(--mono); font-size: 0.58rem; letter-spacing: 0.24em; color: var(--muted); text-transform: uppercase; }
-  .form-group input, .form-group textarea {
-    background: var(--card); border: 1px solid var(--border); color: var(--text);
-    font-family: var(--sans); font-size: 0.88rem; padding: 11px 14px;
-    outline: none; transition: border-color 0.2s; resize: vertical;
-    border-radius: 3px; font-weight: 300;
-  }
-  .form-group input:focus, .form-group textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(200,168,75,0.1); }
-  .form-group textarea { min-height: 120px; }
+.project-link {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--text);
+  border-bottom: 1px solid var(--text);
+  padding-bottom: 3px;
+  transition: all 0.2s;
+}
 
+.project-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+
+
+
+
+  /* CONTACT SECTION */
+#contact {
+  background: var(--bg); /* SAME as page background */
+  padding: 80px 0;
+}
+
+/* REMOVE CARD LOOK */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: start;
+
+  background: transparent; /* IMPORTANT */
+  padding: 0; /* remove box feel */
+  border: none; /* remove border */
+}
+
+/* LEFT SIDE */
+.contact-tagline {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  font-style: italic;
+  color: var(--text);
+  line-height: 1.4;
+  margin-bottom: 28px;
+}
+
+.contact-info p {
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.85;
+  margin-bottom: 32px;
+  font-weight: 300;
+}
+
+/* CONTACT ITEMS */
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.contact-item:hover {
+  color: var(--text);
+}
+
+.contact-item-icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+
+  background: var(--card); /* keep icon style only */
+  color: var(--accent);
+}
+
+.contact-item:hover .contact-item-icon {
+  border-color: var(--accent);
+  background: rgba(200,168,75,0.08);
+}
+
+/* FORM */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.24em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.form-group input,
+.form-group textarea {
+  background: var(--card); /* input still card style */
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 0.88rem;
+  padding: 11px 14px;
+  outline: none;
+  transition: all 0.2s;
+  resize: vertical;
+  border-radius: 3px;
+  font-weight: 300;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(200,168,75,0.1);
+}
+
+.form-group textarea {
+  min-height: 120px;
+}
   /* FOOTER */
   footer {
     border-top: 1px solid var(--border);
-    padding: 28px 56px;
+    padding: 32px 56px;
     display: flex; align-items: center; justify-content: space-between;
-    font-family: var(--mono); font-size: 0.62rem; color: var(--light);
+    font-family: var(--mono); font-size: 0.76rem; color: var(--light);
     background: var(--bg2);
   }
 
@@ -557,7 +668,7 @@
 <!-- NAV -->
 <nav>
   <div class="logo">
-    <span class="logo-star">✦</span> Jinni Girhotra
+    <span class="logo-star">✦</span>Shweta Sharma
   </div>
   <ul class="nav-links">
     <li><a href="#home">Home</a></li>
@@ -590,7 +701,7 @@
       <div class="hero-photo-col">
         <div style="position: relative; display: inline-block;">
           <div class="hero-photo-inner">
-            <img class="hero-photo" src="MyPicture.jpg" alt="Jinni Girhotra" 
+            <img class="hero-photo" src="./profile.jpg" alt="Shweta Sharma" 
                  onerror="this.style.background='linear-gradient(135deg,#e8e4de,#d4c9be)'; this.style.display='block'"/>
           </div>
           <span class="sparkle" style="top:-12px;right:16px;font-size:1.2rem;">✦</span>
@@ -602,13 +713,12 @@
       <!-- Text right -->
       <div class="hero-text-col">
         <div class="hero-greeting">Hello, I'm</div>
-        <h1 class="hero-name">Jinni Girhotra</h1>
+        <h1 class="hero-name">Shweta Sharma</h1>
         <p class="hero-role-line">Open to work as a <span class="typed-text" id="typed"></span><span style="color:var(--accent);">|</span></p>
         <p class="hero-desc">
-          To me, Analytics isn't about reports for the sake of reporting. It’s about understanding the story 
-          behind the numbers and aligning insights with business strategy. I enjoy breaking down complex problems,
-          challenging assumptions, and finding opportunities hidden within data.From forecasting trends to improving operational
-          efficiency, I aim to make data practical, understandable, and impactful for stakeholders at every level.
+         To me, full-stack development isn’t just about writing code,it’s about building meaningful digital experiences that solve real problems. I enjoy breaking down complex requirements, connecting frontend and backend seamlessly, and creating applications that are both functional and user-friendly.
+
+From designing intuitive interfaces to managing data and application logic, I aim to build solutions that are efficient, scalable, and impactful. I’m passionate about turning ideas into working products and continuously improving them to deliver value to users.
 
         </p>
         <div class="hero-cta">
@@ -616,8 +726,8 @@
           <a href="#projects" class="btn btn-outline">View Projects</a>
         </div>
         <div class="hero-links">
-          <a href="https://www.linkedin.com/in/jinni-girhotra/" class="hero-link" target="_blank">LinkedIn <span class="arr">↗</span></a>
-          <a href="mailto:jinni.girhotra@gmail.com" class="hero-link">Email <span class="arr">↗</span></a>
+          <a href="https://www.linkedin.com/in/shweta1084/" class="hero-link" target="_blank">LinkedIn <span class="arr">↗</span></a>
+          <a href="mailto:shweta.m.1084@gmail.com" class="hero-link">Email <span class="arr">↗</span></a>
         </div>
       </div>
     </div>
@@ -632,19 +742,19 @@
 
     <div class="about-layout">
       <div class="about-left reveal">
-        <p>I'm a <strong>Business &amp; Data Analyst</strong> with 7+ years of experience translating complex data into strategic business value. Currently based in Sweden, I've worked across telecom, automotive, and e-commerce industries.</p>
-        <p>I thrive at the intersection of <strong>data, people, and process</strong> — turning ambiguous problems into clear, actionable insights that move organisations forward.</p>
+        <p>I'm a <strong>Fullstack Developer</strong> with hands-on experience building modern web applications using the MERN stack, along with Firebase and AWS. Currently based in Sweden, I have gained practical industry experience through my internship at Hireonix AI..</p>
+        <p>I thrive at the intersection of <strong>design, logic, and user experience</strong>, turning ideas into scalable, user-friendly applications that deliver real value.</p>
 
         <div class="expertise-label">Core Expertise</div>
         <div class="expertise-tags">
-          <span class="expertise-tag">Data Analytics</span>
-          <span class="expertise-tag">Power BI</span>
-          <span class="expertise-tag">SQL</span>
-          <span class="expertise-tag">Python</span>
-          <span class="expertise-tag">Stakeholder Management</span>
-          <span class="expertise-tag">Process Automation</span>
-          <span class="expertise-tag">KPI Frameworks</span>
-          <span class="expertise-tag">ETL Pipelines</span>
+          <span class="expertise-tag">React & JavaScript(ES6+)</span>
+          <span class="expertise-tag">MERN Stack</span>
+          <span class="expertise-tag">REST API Integration</span>
+          <span class="expertise-tag">Firebase & MongoDB</span>
+          <span class="expertise-tag">Responsive UI/UX</span>
+          <span class="expertise-tag">Zustand & Joi Validation</span>
+          <span class="expertise-tag">Git & Agile</span>
+          
         </div>
       </div>
       <div class="about-right reveal">
@@ -652,22 +762,22 @@
           <div class="value-card">
             <div class="value-icon">🎯</div>
             <div class="value-content">
-              <h4>Insight-Driven</h4>
-              <p>I don't just report numbers — I uncover the story behind them and turn it into action.</p>
+              <h4>Inovation-Driven</h4>
+              <p>Turning ideas into modern, scalable web applications through creative thinking and efficient development.</p>
             </div>
           </div>
           <div class="value-card">
             <div class="value-icon">🤝</div>
             <div class="value-content">
-              <h4>Collaborative</h4>
-              <p>Bridging technical and business teams to deliver aligned, high-impact outcomes.</p>
+              <h4>Collaborative Development</h4>
+              <p>Collaborating with functional teams to build efficient, scalable, and high-quality applications.</p>
             </div>
           </div>
           <div class="value-card">
             <div class="value-icon">⚡</div>
             <div class="value-content">
-              <h4>Efficiency-Focused</h4>
-              <p>Automating workflows and streamlining processes to free teams for higher-value work.</p>
+              <h4>Performance-Focused</h4>
+              <p>Building responsive, optimized, and high-performance applications to ensure a smooth and efficient user experience.</p>
             </div>
           </div>
         </div>
@@ -676,24 +786,8 @@
 
     <hr class="about-divider" />
 
-    <!-- Stats -->
-    <div class="about-section-title reveal">By the numbers</div>
-    <div class="stats-row reveal">
-      <div class="stat-item">
-        <div class="stat-num">25%</div>
-        <div class="stat-label">Improved operational efficiency</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-num">15+</div>
-        <div class="stat-label">Projects delivered</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-num">$2M</div>
-        <div class="stat-label">Saved</div>
-      </div>
-    </div>
-
-    <hr class="about-divider" />
+    
+    
 
     <!-- Donut chart -->
     <div class="about-section-title">What drives me</div>
@@ -702,7 +796,7 @@
         <svg class="donut" viewBox="0 0 360 360" id="donutChart"></svg>
         <div class="donut-center">
           <div class="donut-center-text">Work &amp;<br/>Life,<br/>in balance</div>
-          <div class="donut-center-sub">Jinni Girhotra</div>
+          <div class="donut-center-sub">Shweta Sharma</div>
         </div>
       </div>
       <div class="legends">
@@ -728,19 +822,19 @@
   <h2 class="section-title reveal">Academic Background</h2>
   <div class="edu-grid">
     <div class="edu-card reveal">
-      <div class="edu-year">2023 — 2025</div>
-      <div class="edu-degree">Master's Programme in Software Engineering</div>
-      <div class="edu-school">Blekinge Tekniska Högskola, Sweden</div>
+      <div class="edu-year">2024 — 2026</div>
+      <div class="edu-degree">Frontend Developer</div>
+      <div class="edu-school">NBI-Handelsakademin, Sweden</div>
     </div>
     <div class="edu-card reveal">
-      <div class="edu-year">2013 — 2017</div>
-      <div class="edu-degree">Bachelor of Technology in Computer Science</div>
-      <div class="edu-school">Amity University, Noida</div>
+      <div class="edu-year">2012— 2015</div>
+      <div class="edu-degree">Bachelor of Law</div>
+      <div class="edu-school">Maharaja Ganga Singh University, India</div>
     </div>
     <div class="edu-card reveal">
-      <div class="edu-year">2023</div>
-      <div class="edu-degree">Business Analytics Certification</div>
-      <div class="edu-school">Coursera — Google / IBM</div>
+      <div class="edu-year">2003-2005</div>
+      <div class="edu-degree">Bachelor of Commerce (B.Com.)</div>
+      <div class="edu-school">University of Mumbai, India</div>
     </div>
   </div>
 </section>
@@ -750,52 +844,44 @@
   <div class="inner">
     <div class="section-eyebrow">// 03 — Experience</div>
     <h2 class="section-title reveal">Where I've Worked</h2>
+
     <div class="timeline">
+
+      <!-- INTERNSHIP -->
       <div class="timeline-item">
         <div class="timeline-dot"></div>
         <div class="timeline-left">
-          <div class="timeline-period">2025 — Present</div>
-          <div class="timeline-company">Volvo Cars, Sweden</div>
+          <div class="timeline-period">2025 — 2026</div>
+          <div class="timeline-company">Hireonix AI (Remote)</div>
         </div>
         <div class="timeline-right">
-          <div class="timeline-title">Analyst, Software Engineer</div>
+          <div class="timeline-title">Software Engineer Intern</div>
           <ul class="timeline-bullets">
-            <li>Led cross-functional data initiatives increasing operational efficiency by 25% across telecom platforms.</li>
-            <li>Built and managed real-time reporting dashboards using Grafana and Power BI for executive stakeholders.</li>
-            <li>Defined KPIs and translated business requirements into data-driven strategies for product teams.</li>
+            <li>Developed responsive landing pages and integrated frontend with backend services.</li>
+            <li>Worked with MongoDB and REST APIs for efficient data handling.</li>
+            <li>Contributed to production-ready features in a live web application.</li>
+            <li>Gained experience with AWS and modern deployment workflows.</li>
           </ul>
         </div>
       </div>
+
+      <!-- VIKARIE -->
       <div class="timeline-item">
         <div class="timeline-dot"></div>
         <div class="timeline-left">
           <div class="timeline-period">2022 — 2024</div>
-          <div class="timeline-company">Tech Mahindra, Sweden</div>
+          <div class="timeline-company">Göteborg Stad, Sweden</div>
         </div>
         <div class="timeline-right">
-          <div class="timeline-title">Technical Associate</div>
+          <div class="timeline-title">Substitute Teacher (Förskola)</div>
           <ul class="timeline-bullets">
-            <li>Analyzed business requirements and designed new Microsoft Dynamics CRM pages and applications, reducing issue resolution time by 30%.</li>
-            <li>Automated reporting workflows saving 15 hours/week and improving data accuracy by 40%.</li>
-            <li>Collaborated with engineering and product teams to define data pipelines and business metrics.</li>
+            <li>Supported daily activities and learning in preschool environments.</li>
+            <li>Developed strong communication, teamwork, and adaptability skills.</li>
+            <li>Managed responsibilities in dynamic and fast-paced settings.</li>
           </ul>
         </div>
       </div>
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="timeline-left">
-          <div class="timeline-period">2018 — 2022</div>
-          <div class="timeline-company">Tech Mahindra, India</div>
-        </div>
-        <div class="timeline-right">
-          <div class="timeline-title">Software Engineer</div>
-          <ul class="timeline-bullets">
-            <li>Managed data extraction, transformation, and loading (ETL) processes to support daily operations, analytics, and business reporting.</li>
-            <li>Created interactive visualizations and reports adopted across 3 regional business units.</li>
-            <li>Developed and automated weekly executive reports, reducing manual reporting effort by 40%.</li>
-          </ul>
-        </div>
-      </div>
+
     </div>
   </div>
 </div>
@@ -804,34 +890,76 @@
 <section id="skills">
   <div class="section-eyebrow">// 04 — Skills</div>
   <h2 class="section-title reveal">What I Work With</h2>
+
   <div class="skills-grid">
+
+    <!-- FRONTEND -->
     <div class="skill-category reveal">
-      <div class="skill-cat-title">Languages &amp; Querying</div>
+      <div class="skill-cat-title">Frontend Development</div>
       <div class="skill-tags">
-        <span class="tag">SQL</span><span class="tag">Python</span>
-        <span class="tag">Excel VBA</span><span class="tag">C#</span>
+        <span class="tag">React</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">TypeScript</span>
+        <span class="tag">HTML5</span>
+        <span class="tag">CSS3</span>
       </div>
     </div>
+
+    <!-- BACKEND -->
     <div class="skill-category reveal">
-      <div class="skill-cat-title">Analytics &amp; BI</div>
+      <div class="skill-cat-title">Backend Development</div>
       <div class="skill-tags">
-        <span class="tag">Power BI</span><span class="tag">Looker</span>
-        <span class="tag">Google Analytics</span><span class="tag">A/B Testing</span>
+        <span class="tag">Node.js</span>
+        <span class="tag">Express</span>
+        <span class="tag">REST APIs</span>
+        <span class="tag">JWT</span>
       </div>
     </div>
+
+    <!-- DATABASE -->
     <div class="skill-category reveal">
-      <div class="skill-cat-title">Process Modeling</div>
+      <div class="skill-cat-title">Databases & Cloud</div>
       <div class="skill-tags">
-        <span class="tag">BPMN</span><span class="tag">UML</span>
+        <span class="tag">MongoDB</span>
+        <span class="tag">Firebase</span>
+        <span class="tag">DynamoDB</span>
+        <span class="tag">AWS</span>
       </div>
     </div>
+
+    <!-- TOOLS -->
     <div class="skill-category reveal">
-      <div class="skill-cat-title">Tools &amp; Platforms</div>
+      <div class="skill-cat-title">Tools & Workflow</div>
       <div class="skill-tags">
-        <span class="tag">AWS</span><span class="tag">Azure</span>
-        <span class="tag">Jira</span><span class="tag">Confluence</span><span class="tag">Git</span>
+        <span class="tag">Git</span>
+        <span class="tag">GitHub</span>
+        <span class="tag">VS Code</span>
+        <span class="tag">npm</span>
+        <span class="tag">Jira</span>
       </div>
     </div>
+
+    <!-- STATE & VALIDATION -->
+    <div class="skill-category reveal">
+      <div class="skill-cat-title">State & Validation</div>
+      <div class="skill-tags">
+        <span class="tag">Zustand</span>
+        <span class="tag">Joi</span>
+        <span class="tag">React Hook Form</span>
+        <span class="tag">Zod</span>
+      </div>
+    </div>
+
+    <!-- DESIGN -->
+    <div class="skill-category reveal">
+      <div class="skill-cat-title">Design & UI/UX</div>
+      <div class="skill-tags">
+        <span class="tag">Figma</span>
+        <span class="tag">Responsive Design</span>
+        <span class="tag">Accessibility</span>
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -840,76 +968,118 @@
   <div class="inner">
     <div class="section-eyebrow">// 05 — Projects</div>
     <h2 class="section-title reveal">Selected Work</h2>
+
     <div class="projects-grid">
+
+      <!-- PROJECT 1 -->
       <div class="project-card">
         <div class="project-num">01</div>
-        <div class="project-name">Vehicle Network Update</div>
-        <div class="project-desc">End-to-end churn analysis for a telecom client, identifying key drivers and reducing churn by 18% through targeted retention strategies.</div>
-        <div class="project-tech">
-          <span class="tech-badge">SQL</span><span class="tech-badge">Power BI</span>
-          <span class="tech-badge">Azure</span><span class="tech-badge">Grafana</span>
+        <div class="project-name">FirstStep – Student Onboarding System</div>
+        <div class="project-desc">
+          Centralized onboarding platform for schools, replacing manual workflows 
+          with structured student data management and progress tracking.
         </div>
+        <div class="project-tech">
+          <span class="tech-badge">React</span>
+          <span class="tech-badge">Firebase</span>
+          <span class="tech-badge">Firestore</span>
+          <span class="tech-badge">Zod</span>
+          <span class="tech-badge">React Hook Form</span>
+        </div>
+
+        <div class="project-links">
+    <a href="https://dharavi15.github.io/firststep/" target="_blank" class="project-link">
+      Live Demo ↗
+    </a>
+    <a href="https://github.com/dharavi15/firststep" target="_blank" class="project-link">
+      GitHub ↗
+    </a>
+  </div>
       </div>
+
+      
+      <!-- PROJECT 2 -->
       <div class="project-card">
         <div class="project-num">02</div>
-        <div class="project-name">CDR Performance Dashboard</div>
-        <div class="project-desc">Interactive executive dashboard tracking real-time sales KPIs across 5 regions, cutting reporting time by 60% and enabling faster decisions.</div>
-        <div class="project-tech">
-          <span class="tech-badge">Power BI</span><span class="tech-badge">SQL</span>
-          <span class="tech-badge">DAX</span><span class="tech-badge">Excel</span>
+        <div class="project-name">Chappy Chat App</div>
+        <div class="project-desc">
+          Full-stack messaging application with secure authentication, REST APIs, 
+          and scalable backend using AWS DynamoDB.
         </div>
+        <div class="project-tech">
+          <span class="tech-badge">React</span>
+          <span class="tech-badge">Node.js</span>
+          <span class="tech-badge">Express</span>
+          <span class="tech-badge">DynamoDB</span>
+          <span class="tech-badge">JWT</span>
+        </div>
+         <div class="project-links">
+    
+    <a href="https://github.com/dharavi15/my-Chappy-App" target="_blank" class="project-link">GitHub ↗</a>
+  </div>
+
+    
       </div>
+
+      <!-- PROJECT 3 -->
       <div class="project-card">
         <div class="project-num">03</div>
-        <div class="project-name">Automobile Sales Forecasting</div>
-        <div class="project-desc">Time-series forecasting model predicting monthly vehicle sales with 91% accuracy, integrated into an operations planning dashboard.</div>
-        <div class="project-tech">
-          <span class="tech-badge">Power BI</span><span class="tech-badge">SQL</span>
-          <span class="tech-badge">Power App</span>
-          <span class="tech-badge">Case Type Modeling</span>          
+        <div class="project-name">Summer Toy Webshop</div>
+        <div class="project-desc">
+          Production-style e-commerce SPA with dynamic cart, product management, 
+          and smart filtering for a seamless user experience.
         </div>
-      </div>
-      <div class="project-card">
-        <div class="project-num">04</div>
-        <div class="project-name">Operational Efficiency Report</div>
-        <div class="project-desc">Automated weekly ops reporting system replacing manual Excel processes, saving 15 hours/week and providing real-time anomaly alerts.</div>
         <div class="project-tech">
-          <span class="tech-badge">Python</span><span class="tech-badge">Logic App</span>
-          <span class="tech-badge">Power BI</span><span class="tech-badge">SQL</span>
-          <span class="tech-badge">Power App</span>
+          <span class="tech-badge">React</span>
+          <span class="tech-badge">Firebase</span>
+          <span class="tech-badge">Zustand</span>
+          <span class="tech-badge">Joi</span>
+          <span class="tech-badge">CSS</span>
         </div>
+         <div class="project-links">
+   
+    <a href="https://github.com/dharavi15/summer-toy-heaven" target="_blank" class="project-link">GitHub ↗</a>
+  </div>
       </div>
+
+<!-- PROJECT 4 -->
+<div class="project-card">
+  <div class="project-num">04</div>
+
+  <div class="project-name">Basilika Restaurant Website</div>
+
+  <div class="project-desc">
+    Responsive restaurant website featuring menu display, modern layout, and form validation. 
+    Built with semantic HTML, CSS Grid, and Flexbox to ensure accessibility and a smooth user experience.
+  </div>
+
+  <div class="project-tech">
+    <span class="tech-badge">HTML</span>
+    <span class="tech-badge">CSS</span>
+    <span class="tech-badge">JavaScript</span>
+    <span class="tech-badge">Responsive Design</span>
+  </div>
+   <div class="project-links">
+    
+    <a href="https://github.com/NinjaNean/basilika" target="_blank" class="project-link">GitHub ↗</a>
+  </div>
+</div>    
+
+
+
     </div>
   </div>
 </div>
 
-<!-- SERVICES -->
-<section id="services">
-  <div class="section-eyebrow">// 06 — Services</div>
-  <h2 class="section-title reveal">How I Can Help</h2>
-  <div class="services-grid">
-    <div class="service-card reveal">
-      <div class="service-icon">📊</div>
-      <div class="service-name">Data Analytics</div>
-      <div class="service-desc">Transform raw data into actionable business insights using advanced statistical analysis, segmentation, and visualization.</div>
-    </div>
-    <div class="service-card reveal">
-      <div class="service-icon">📈</div>
-      <div class="service-name">Business Intelligence</div>
-      <div class="service-desc">Design and build interactive dashboards and reporting systems in Power BI tailored to stakeholder needs.</div>
-    </div>
-    <div class="service-card reveal">
-      <div class="service-icon">🔍</div>
-      <div class="service-name">Strategic Reporting</div>
-      <div class="service-desc">Define KPIs, build performance frameworks, and deliver executive-level reports that drive confident decision-making.</div>
-    </div>
-    <div class="service-card reveal">
-      <div class="service-icon">⚙️</div>
-      <div class="service-name">Process Automation</div>
-      <div class="service-desc">Automate manual data workflows using Python and SQL, reducing errors and freeing teams to focus on high-value work.</div>
+
+
+
+
     </div>
   </div>
-</section>
+</div>
+
+
 
 <!-- CONTACT -->
 <div class="alt-section" id="contact">
@@ -919,14 +1089,14 @@
     <div class="contact-layout">
       <div class="contact-info reveal">
         <p class="contact-tagline">Have a project in mind or want to collaborate?</p>
-        <p>I'm always open to discussing new opportunities. Whether it's a data challenge, a dashboard project, or just a conversation about analytics — let's build something great together.</p>
-        <a href="mailto:jinni.girhotra@gmail.com" class="contact-item" style="display:flex;">
+        <p>I'm always open to new opportunities in full-stack development. I build responsive web applications using React, JavaScript, and Firebase, focusing on clean user experiences and reliable functionality. Whether it's developing new features or solving real-world problems — let's build something great together.</p>
+        <a href="mailto:shweta.m.1084@gmail.com" class="contact-item" style="display:flex;">
           <span class="contact-item-icon">✉</span>
-          <span>jinni.girhotra@gmail.com</span>
+          <span>shweta.m.1084@gmail.com</span>
         </a>
-        <a href="https://www.linkedin.com/in/jinni-girhotra/" class="contact-item" target="_blank" style="display:flex;">
+        <a href="https://www.linkedin.com/in/shweta1084//" class="contact-item" target="_blank" style="display:flex;">
           <span class="contact-item-icon">in</span>
-          <span>linkedin.com/in/jinnigirhotra</span>
+          <span>linkedin.com/in/shweta1084/</span>
         </a>
       </div>
       <form class="contact-form reveal" onsubmit="handleSubmit(event)">
@@ -942,7 +1112,8 @@
           <label>Message</label>
           <textarea placeholder="Tell me about your project..."></textarea>
         </div>
-        <button type="submit" class="btn btn-primary" style="width:fit-content;">Send Message</button>
+        <button class="btn btn-outline">
+          <a href="mailto:shweta.m.1084@gmail.com">Send Message</button>
       </form>
     </div>
   </div>
@@ -950,15 +1121,15 @@
 
 <!-- FOOTER -->
 <footer>
-  <span>© 2026 Jinni Girhotra — All rights reserved.</span>
-  <span style="color: var(--accent);">Designed &amp; Built by JG. ✦</span>
+  <span>© 2026 Shweta Sharma — All rights reserved.</span>
+  <span style="color: var(--accent);">Designed &amp; Built by SS. ✦</span>
 </footer>
 
 <div class="tooltip-chart" id="tooltip"></div>
 
 <script>
   // Typed
-  const roles = ["DATA ANALYST","BUSINESS ANALYST"];
+  const roles = [" Frontend Developer","Backend Developer","Fullstack Developer"];
   let ri = 0, ci = 0, deleting = false;
   const el = document.getElementById("typed");
   function type() {
@@ -999,21 +1170,86 @@
 
   // Donut chart
   const work = [
-    { name: "Data Analytics",       pct: 28, emoji: "📊", color: "#3d3028", desc: "Turning raw data into business decisions" },
-    { name: "Business Intelligence", pct: 22, emoji: "📈", color: "#5a4535", desc: "Dashboards, KPIs & stakeholder reporting" },
-    { name: "Process Automation",   pct: 18, emoji: "⚙️",  color: "#7a6050", desc: "Python & SQL workflows that save hours" },
-    { name: "Strategic Reporting",  pct: 16, emoji: "🔍", color: "#9e7e68", desc: "Executive-level insights & frameworks" },
-    { name: "Team Leadership",      pct: 16, emoji: "🤝", color: "#b89880", desc: "Collaborative, trust-driven teams" },
-  ];
-  const personal = [
-    { name: "Dancing",   pct: 20, emoji: "💃", color: "#c8a84b", desc: "Resetting rhythm & energy" },
-    { name: "Reading",   pct: 18, emoji: "📚", color: "#d4b96a", desc: "Getting lost in stories & ideas" },
-    { name: "Languages", pct: 17, emoji: "🌍", color: "#e0cc88", desc: "Took on Swedish — always curious" },
-    { name: "Painting",  pct: 15, emoji: "🎨", color: "#c8b460", desc: "Painting flowers, one petal at a time" },
-    { name: "Cooking",   pct: 14, emoji: "🍳", color: "#e8d8a0", desc: "Experimenting with new dishes" },
-    { name: "Sports",    pct: 16, emoji: "🏊", color: "#b8982a", desc: "Currently conquering a fear of water" },
-  ];
-
+  { 
+    name: "Frontend Development (React)",       
+    pct: 28, 
+    emoji: "💻", 
+    color: "#3d3028", 
+    desc: "Turning ideas into interactive user experiences" 
+  },
+  { 
+    name: "Backend Development (Node.js)", 
+    pct: 22, 
+    emoji: "🛠️", 
+    color: "#5a4535", 
+    desc: "Building scalable APIs and server-side logic" 
+  },
+  { 
+    name: "Database Management",   
+    pct: 18, 
+    emoji: "🗄️",  
+    color: "#7a6050", 
+    desc: "Managing data with MongoDB, Firebase & DynamoDB" 
+  },
+  { 
+    name: "API Integration",  
+    pct: 16, 
+    emoji: "🔗", 
+    color: "#9e7e68", 
+    desc: "Connecting frontend and backend seamlessly" 
+  },
+  { 
+    name: "Cloud & Deployment",      
+    pct: 16, 
+    emoji: "☁️", 
+    color: "#b89880", 
+    desc: "Working with AWS and modern deployment workflows" 
+  },
+];
+ const personal = [
+  { 
+    name: "Dancing",   
+    pct: 20, 
+    emoji: "💃", 
+    color: "#c8a84b", 
+    desc: "Folk & Bollywood dance — energy, rhythm and expression" 
+  },
+  { 
+    name: "Reading",   
+    pct: 18, 
+    emoji: "📚", 
+    color: "#d4b96a", 
+    desc: "Exploring stories, ideas and continuous learning" 
+  },
+  { 
+    name: "Languages", 
+    pct: 17, 
+    emoji: "🌍", 
+    color: "#e0cc88", 
+    desc: "Completed Svenska som andraspråk 2 — love learning languages" 
+  },
+  { 
+    name: "Painting",  
+    pct: 15, 
+    emoji: "🎨", 
+    color: "#c8b460", 
+    desc: "Portraits, watercolor & acrylic — creativity on canvas" 
+  },
+  { 
+    name: "Cooking",   
+    pct: 14, 
+    emoji: "🍳", 
+    color: "#e8d8a0", 
+    desc: "Passion for cooking new dishes and baking cakes" 
+  },
+  { 
+    name: "Swimming",    
+    pct: 16, 
+    emoji: "🏊", 
+    color: "#b8982a", 
+    desc: "Building confidence and enjoying the water" 
+  },
+];
   const cx = 180, cy = 180;
   const outerR = 165, outerr = 112;
   const innerR = 102, innerr = 55;
